@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Askanije Timotić — Psihoterapija · Beograd</title>
+<meta name="description" content="Askanije Timotić — psihoterapeut sa više od 25 godina iskustva. Individualna psihoterapija u Beogradu, Dorćol. Poverljiv, profesionalan i zasnovan na dokazima.">
+<meta name="keywords" content="psihoterapeut Beograd, psihoterapija Dorćol, Askanije Timotić, klinička psihologija, individualna terapija">
+<meta name="author" content="Askanije Timotić">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Askanije Timotić — Psihoterapija">
+<meta property="og:description" content="Više od 25 godina posvećenog psihoterapijskog rada. Individualna terapija u Beogradu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<!-- <meta property="og:image" content="https://yourdomain.rs/og-image.jpg"> -->
+<!-- <meta property="og:url" content="https://yourdomain.rs"> -->
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Askanije Timotić — Psihoterapija">
+<meta name="twitter:description" content="Više od 25 godina posvećenog psihoterapijskog rada u Beogradu.">
+
+<!-- Favicon — inline SVG monogram -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A1A18'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='400' fill='%23F6F4F0'%3EAT%3C/text%3E%3C/svg%3E">
+
+<!-- Google Analytics — zameni G-XXXXXXXXXX svojim tracking ID-jem -->
+<!--
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-bg: #F6F4F0;
+    --color-bg-warm: #EDE9E3;
+    --color-text: #1A1A18;
+    --color-text-secondary: #6B6860;
+    --color-text-tertiary: #9B978E;
+    --color-accent: #8B7355;
+    --color-accent-light: #B09B7A;
+    --color-divider: #D8D3CB;
+    --color-card: #FFFFFF;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(246, 244, 240, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.4s ease;
+  }
+
+  nav.scrolled {
+    border-bottom-color: var(--color-divider);
+  }
+
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+    align-items: center;
+  }
+
+  .nav-links a {
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--color-accent);
+    transition: width 0.3s ease;
+  }
+
+  .nav-links a:hover { color: var(--color-text); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-cta {
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--color-card) !important;
+    background: var(--color-text);
+    padding: 0.6rem 1.5rem;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: opacity 0.3s ease;
+  }
+
+  .nav-cta:hover { opacity: 0.8; }
+  .nav-cta::after { display: none !important; }
+
+  /* ─── MOBILE MENU ─── */
+  .mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+
+  .mobile-menu-btn span {
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background: var(--color-text);
+    margin: 5px 0;
+    transition: all 0.3s ease;
+  }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--color-bg);
+    z-index: 99;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .mobile-menu.open { display: flex; }
+
+  .mobile-menu a {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .mobile-menu a:hover { color: var(--color-accent); }
+
+  .mobile-menu-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--color-text);
+    padding: 0.5rem;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 3rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero-overline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.2s forwards;
+  }
+
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+    max-width: 800px;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.4s forwards;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--color-accent);
+  }
+
+  .hero-subtitle {
+    margin-top: 2rem;
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: var(--color-text-secondary);
+    max-width: 480px;
+    line-height: 1.8;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.6s forwards;
+  }
+
+  .hero-cta-group {
+    margin-top: 3rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.8s forwards;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-card);
+    background: var(--color-text);
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    background: transparent;
+    padding: 0.9rem 1.5rem;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: color 0.3s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-secondary:hover { color: var(--color-text); }
+
+  .hero-scroll-hint {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0;
+    animation: fadeUp 1s ease 1.2s forwards;
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 48px;
+    background: linear-gradient(to bottom, var(--color-divider), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  /* ─── CREDENTIALS ─── */
+  .credentials {
+    padding: 6rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .credentials-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--color-divider);
+    border: 1px solid var(--color-divider);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .credential-item {
+    background: var(--color-card);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    transition: background 0.3s ease;
+  }
+
+  .credential-item:hover {
+    background: var(--color-bg-warm);
+  }
+
+  .credential-number {
+    font-family: var(--font-display);
+    font-size: 2.75rem;
+    font-weight: 300;
+    color: var(--color-text);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .credential-label {
+    font-size: 0.8125rem;
+    color: var(--color-text-tertiary);
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── ABOUT ─── */
+  .about {
+    padding: 8rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .about-image {
+    aspect-ratio: 3/4;
+    border-radius: 16px;
+    background: var(--color-bg-warm);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8125rem;
+    color: var(--color-text-tertiary);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .about-image-placeholder small {
+    font-size: 0.6875rem;
+    color: var(--color-text-tertiary);
+    opacity: 0.6;
+  }
+
+  .about-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--color-divider);
+    border-radius: 16px;
+    pointer-events: none;
+  }
+
+  .about-content .section-overline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .about-content p {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .about-details {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .about-detail {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-divider);
+  }
+
+  .about-detail-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    min-width: 100px;
+    flex-shrink: 0;
+  }
+
+  .about-detail-value {
+    font-size: 0.9375rem;
+    color: var(--color-text);
+  }
+
+  /* ─── APPROACH ─── */
+  .approach {
+    padding: 8rem 3rem;
+    background: var(--color-text);
+    color: var(--color-bg);
+  }
+
+  .approach-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .approach .section-overline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .approach h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 4rem;
+    max-width: 600px;
+    color: var(--color-bg);
+  }
+
+  .approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .approach-card {
+    padding: 2.5rem 2rem;
+    border: 1px solid rgba(246,244,240,0.1);
+    border-radius: 16px;
+    transition: all 0.4s ease;
+  }
+
+  .approach-card:hover {
+    border-color: rgba(246,244,240,0.2);
+    background: rgba(246,244,240,0.04);
+  }
+
+  .approach-card-number {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--color-accent-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .approach-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+    color: var(--color-bg);
+  }
+
+  .approach-card p {
+    font-size: 0.875rem;
+    color: rgba(246,244,240,0.55);
+    line-height: 1.7;
+  }
+
+  /* ─── LOCATIONS ─── */
+  .locations {
+    padding: 8rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .locations .section-overline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .locations h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 4rem;
+    text-align: center;
+  }
+
+  .locations-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .location-card {
+    background: var(--color-card);
+    border: 1px solid var(--color-divider);
+    border-radius: 16px;
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+  }
+
+  .location-card:hover {
+    border-color: var(--color-accent-light);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+  }
+
+  .location-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+  }
+
+  .location-card .location-type {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 1.25rem;
+  }
+
+  .location-card p {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+  }
+
+  .location-card .location-hours {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-divider);
+    font-size: 0.8125rem;
+    color: var(--color-text-tertiary);
+  }
+
+  /* ─── CLIENT CTA ─── */
+  .client-cta {
+    padding: 8rem 3rem;
+    text-align: center;
+    background: var(--color-bg-warm);
+  }
+
+  .client-cta-inner {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .client-cta .section-overline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 1.5rem;
+  }
+
+  .client-cta h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .client-cta p {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    padding: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--color-divider);
+  }
+
+  .footer-left {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 500;
+  }
+
+  .footer-right {
+    font-size: 0.8125rem;
+    color: var(--color-text-tertiary);
+  }
+
+  .footer-right a {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-right a:hover { color: var(--color-text); }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.7; }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .mobile-menu-btn { display: block; }
+    .hero { padding: 7rem 1.5rem 4rem; }
+    .hero h1 { font-size: clamp(2.25rem, 8vw, 3.5rem); }
+    .hero-cta-group { flex-direction: column; align-items: flex-start; }
+    .credentials { padding: 3rem 1.5rem; }
+    .credentials-grid { grid-template-columns: repeat(2, 1fr); }
+    .about { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
+    .about-image { max-height: 400px; }
+    .approach { padding: 4rem 1.5rem; }
+    .approach-grid { grid-template-columns: 1fr; }
+    .approach h2 { font-size: 2rem; }
+    .locations { padding: 4rem 1.5rem; }
+    .locations-grid { grid-template-columns: 1fr; }
+    .client-cta { padding: 4rem 1.5rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">Askanije Timotić</a>
+  <ul class="nav-links">
+    <li><a href="#o-meni">O meni</a></li>
+    <li><a href="#pristup">Pristup</a></li>
+    <li><a href="#lokacije">Lokacije</a></li>
+    <li><a href="#klijenti" class="nav-cta">Portal za klijente</a></li>
+  </ul>
+  <button class="mobile-menu-btn" onclick="document.getElementById('mobileMenu').classList.add('open')" aria-label="Otvori meni">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" onclick="document.getElementById('mobileMenu').classList.remove('open')" aria-label="Zatvori meni">&times;</button>
+  <a href="#o-meni" onclick="document.getElementById('mobileMenu').classList.remove('open')">O meni</a>
+  <a href="#pristup" onclick="document.getElementById('mobileMenu').classList.remove('open')">Pristup</a>
+  <a href="#lokacije" onclick="document.getElementById('mobileMenu').classList.remove('open')">Lokacije</a>
+  <a href="#klijenti" onclick="document.getElementById('mobileMenu').classList.remove('open')">Portal za klijente</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overline">Psihoterapija · Beograd, Dorćol</div>
+  <h1>Prostor za <em>razumevanje</em> sebe</h1>
+  <p class="hero-subtitle">Više od 25 godina posvećenog rada sa pojedincima koji traže dublji uvid, jasnoću i promenu.</p>
+  <div class="hero-cta-group">
+    <a href="#klijenti" class="btn-primary">
+      Pristupite portalu
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a href="#o-meni" class="btn-secondary">Saznajte više</a>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="credentials reveal">
+  <div class="credentials-grid">
+    <div class="credential-item">
+      <div class="credential-number">25+</div>
+      <div class="credential-label">Godina iskustva</div>
+    </div>
+    <div class="credential-item">
+      <div class="credential-number">3000+</div>
+      <div class="credential-label">Sprovedenih sesija</div>
+    </div>
+    <div class="credential-item">
+      <div class="credential-number">60+</div>
+      <div class="credential-label">Aktivnih klijenata</div>
+    </div>
+    <div class="credential-item">
+      <div class="credential-number">100%</div>
+      <div class="credential-label">Po preporuci</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal" id="o-meni">
+  <div class="about-image">
+    <div class="about-image-placeholder">
+      Fotografija
+      <small>Zameni sa pravom slikom</small>
+    </div>
+  </div>
+  <div class="about-content">
+    <div class="section-overline">O meni</div>
+    <h2>Askanije Timotić</h2>
+    <p>Diplomirao na Filozofskom fakultetu u Beogradu, smer Psihologija. Specijalizacija iz kliničke psihologije sa dugogodišnjim iskustvom u individualnom psihoterapijskom radu.</p>
+    <p>Pristup zasnovan na dubinskom razumevanju ličnosti, sa fokusom na trajne promene koje klijenti mogu da integrišu u svakodnevni život.</p>
+    <div class="about-details">
+      <div class="about-detail">
+        <span class="about-detail-label">Obrazovanje</span>
+        <span class="about-detail-value">Filozofski fakultet, Univerzitet u Beogradu</span>
+      </div>
+      <div class="about-detail">
+        <span class="about-detail-label">Specijalizacija</span>
+        <span class="about-detail-value">Klinička psihologija</span>
+      </div>
+      <div class="about-detail">
+        <span class="about-detail-label">Licence</span>
+        <span class="about-detail-value">Komora psihoterapeuta Srbije</span>
+      </div>
+      <div class="about-detail">
+        <span class="about-detail-label">Lokacija</span>
+        <span class="about-detail-value">Dorćol, Beograd</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach" id="pristup">
+  <div class="approach-inner">
+    <div class="section-overline">Pristup radu</div>
+    <h2>Poverljiv, individualizovan i zasnovan na dokazima</h2>
+    <div class="approach-grid">
+      <div class="approach-card reveal">
+        <div class="approach-card-number">01</div>
+        <h3>Inicijalni razgovor</h3>
+        <p>Upoznavanje sa vašim potrebama, postavljanje ciljeva terapije i kreiranje individualnog plana rada.</p>
+      </div>
+      <div class="approach-card reveal">
+        <div class="approach-card-number">02</div>
+        <h3>Dijagnostička procena</h3>
+        <p>Sveobuhvatna procena korišćenjem standardizovanih instrumenata — dostupnih i putem online portala za klijente.</p>
+      </div>
+      <div class="approach-card reveal">
+        <div class="approach-card-number">03</div>
+        <h3>Terapijski proces</h3>
+        <p>Kontinuirani rad na postizanju postavljenih ciljeva, sa redovnim praćenjem napretka i prilagođavanjem pristupa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations reveal" id="lokacije">
+  <div class="section-overline">Gde radim</div>
+  <h2>Lokacije</h2>
+  <div class="locations-grid">
+    <div class="location-card">
+      <h3>Privatna praksa</h3>
+      <div class="location-type">Primarna lokacija</div>
+      <p>Cara Dušana 2<br>Dorćol, Beograd 11000</p>
+      <div class="location-hours">Pon — Pet · 9:00 — 19:00</div>
+    </div>
+    <div class="location-card">
+      <h3>Online sesije</h3>
+      <div class="location-type">Video poziv</div>
+      <p>Za klijente koji preferiraju sesije na daljinu ili se nalaze van Beograda.</p>
+      <div class="location-hours">Po dogovoru</div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT CTA -->
+<section class="client-cta" id="klijenti">
+  <div class="client-cta-inner">
+    <div class="section-overline">Za postojeće klijente</div>
+    <h2>Portal za klijente</h2>
+    <p>Pristupite svom profilu, popunite dodeljene upitnike i pregledajte izveštaje — sve na jednom mestu, bezbedno i poverljivo.</p>
+    <a href="/login" class="btn-primary">
+      Prijavite se
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">Askanije Timotić</div>
+  <div class="footer-right">
+    <a href="#">Politika privatnosti</a> · © 2026
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
